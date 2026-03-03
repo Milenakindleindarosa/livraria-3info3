@@ -1,2 +1,3 @@
 from .user import UserSerializer
-from .categotia import CategoriaSerializer
+from .categoria import CategoriaSerializer
+from .editora import EditoraSerializer
